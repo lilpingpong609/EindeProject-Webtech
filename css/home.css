@@ -1,0 +1,234 @@
+/* —— ALGEMENE PAGINA —— */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    color: #001e1d;
+    font-weight: bold;
+}
+
+header {
+    background-color: #004643;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 1.5rem 0;
+}
+
+.image_logo img {
+    width: 250px;
+}
+
+nav {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+}
+
+a {
+    color: white;
+    font-size: 1.1rem;
+    text-decoration: none;
+}
+
+#search_bar {
+    border-radius: 3rem;
+    padding: 0.5rem 1rem;
+    border: 2px solid #abd1c6;
+}
+.subtitel{
+    font-size: large;
+}
+
+main {
+    background-color: #abd1c6;
+    padding: 2rem;
+}
+
+/* —— 2-KOLOMS GRID —— */
+.layout {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3rem;
+}
+
+/* LINKER KOLOM */
+.left-column {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+/* —— INTRO TEKST —— */
+.intro-container {
+    text-align: center;
+    color: #001e1d;
+}
+
+.motto {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+}
+
+.shop_button {
+    padding: 10px 20px;
+    background-color: #f9bc60;
+    color: #001e1d;
+    border: none;
+    cursor: pointer;
+    border-radius: 1rem;
+    margin-bottom: 1rem;
+}
+
+.shop_button:hover {
+    background-color: #fc9802;
+}
+
+.subtitel {
+    font-size: 1rem;
+    line-height: 1.4;
+    font-size: large;
+}
+
+/* —— BEST SELLERS —— */
+.Best_seller {
+    font-size: 1.6rem;
+    margin-bottom: 1rem;
+}
+
+/* —— PRODUCT GRID —— */
+.Pictures_section {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+}
+
+/* PRODUCT KAART */
+.product-card {
+    background: white;
+    padding: 1rem;
+    border-radius: 1rem;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+.product-card img {
+    width: 100%;
+    border-radius: 0.5rem;
+}
+
+.product-info {
+    margin: 0.5rem 0;
+}
+
+.Home_page_buy_button {
+    padding: 1rem;
+    border-radius: 0.8rem;
+    background-color: #f9bc60;
+}
+
+/* —— AUTEURKAART —— */
+.card-container {
+    background: white;
+    border-radius: 1rem;
+    padding: 2rem 1rem;
+    text-align: center;
+    border: 1px solid #ddd;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+}
+
+.profile-img-container {
+    margin: 0 auto;
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    overflow: hidden;
+    border: 5px solid white;
+    margin-top: -75px;
+}
+
+.profile-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+footer {
+    background-color: #004643;
+    color: white;
+    padding: 1rem;
+    text-align: center;
+    max-height: max-content;
+}
+.product-card img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+.product-card img {
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+}
+
+.product-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    flex: 3;
+}
+
+.product-buttons {
+    display: flex;
+    justify-content: space-between;
+    gap: 0.5rem;
+}
+@media (max-width: 768px) {
+
+    .layout {
+        grid-template-columns: 1fr;
+    }
+    .Pictures_section {
+        grid-template-columns: 1fr;
+    }
+
+    .image_logo img {
+        width: 200px;
+    }
+}
+@media (min-width: 900px) {
+    header {
+        flex-direction: row;
+        justify-content: space-between;
+        padding: 1rem 3rem;
+    }
+
+    nav {
+        flex-direction: row;
+        gap: 2rem;
+        align-items: center;
+    }
+
+    .image_logo img {
+        width: 220px;
+    }
+    .layout{
+    height: 70vh;
+    }
+    .product-card img {
+    width: max-content;
+    object-fit: cover;
+    }
+
+    .product-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    flex: 3;
+    }
+    .product-buttons {
+    display: flex;
+    justify-content: space-between;
+    gap: 0.5rem;
+    }
+}

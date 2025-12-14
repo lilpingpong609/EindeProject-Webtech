@@ -1,0 +1,91 @@
+html, body {
+    width: 100%;
+    overflow-x: hidden;
+}
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    color: #fffffe;
+    margin: 0px;
+    padding: 0px;
+}
+button{
+    background-color: #f9bc60;
+    color: #001e1d;
+    padding: 22px;
+    font-weight: bolder;
+    border-radius: 1rem;
+}
+button:hover{
+    background-color:#fc9802;
+}
+#search_bar{
+    background-color: rgb(255, 250, 250);
+    border-radius: 5rem;
+    margin-bottom: 2rem;
+    width: 8rem;
+    border: 3px solid #abd1c6;
+    font-size: small;
+}
+.image_logo{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.logo{
+    width: 505px;
+}
+a{
+    color: #fffffe ;
+    text-decoration: none;
+}
+header{
+    background-color: #004643;
+    max-width: 100%;
+    display: flex;
+    color: black;
+}
+main{
+    background-color: #abd1c6;
+}
+footer{
+    text-align: center;
+    background-color: #004643;
+    width: 100%;
+}
+header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+}
+nav {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+}
+#search_bar {
+    border-radius: 3rem;
+    padding: 0.5rem 1rem;
+    border: 2px solid #abd1c6;
+}
+
+/* HEADER DESKTOP LAYOUT */
+@media (min-width: 900px) {
+    header {
+        flex-direction: row;
+        justify-content: space-between;
+        padding: 1rem 3rem;
+    }
+
+    nav {
+        flex-direction: row;
+        gap: 2rem;
+        align-items: center;
+    }
+
+    .image_logo img {
+        width: 220px;
+    }
+}
